@@ -28,7 +28,11 @@ or document preview. Avoid gradients, glow, glass, and unrelated accent colors.
 
 ## Typography
 
-- Use JetBrains Mono for the landing page's headings, body, prompts, and links.
+- Use self-hosted GRUB Unicode for headings, body, navigation, prompts, code, and
+  links across all pages. Its webfont is
+  converted from `unicode.pf2` (GNU Unifont Regular 16), preserving the bitmap
+  glyphs and metrics. The source is regular-only; browsers synthesize bold and
+  italic emphasis. Keep system monospace fallbacks for unsupported characters.
 - Make headings and outcomes large enough to carry the hierarchy without relying
   on a second display or serif face.
 - Keep body copy at least 14px, preferably 15-16px. Supporting text must remain

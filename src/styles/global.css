@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
 /* Shared tokens for the terminal portfolio. */
 
@@ -44,10 +45,10 @@
   --shadow-floating: 0 16px 48px -12px rgba(0, 0, 0, 0.18);
 
   /* --- Type families --- */
-  --font-display: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-display: var(--font-mono);
+  --font-sans: var(--font-mono);
+  --font-mono: "GRUB Unicode", "DejaVu Sans Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --font-serif: var(--font-mono);
 
   /* --- Type scale --- */
   --text-display: 80px;

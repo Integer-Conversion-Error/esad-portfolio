@@ -295,7 +295,7 @@ export const smallProjects: SmallProject[] = [
   {
     slug: "autoscraper",
     index: "03 / 03",
-    title: "AutoScraper (Kaya Auto)",
+    title: "AutoScraper",
     description:
       "Collect vehicle listings concurrently and flag unusual prices. It helped me find my current car.",
     role: "Solo developer",

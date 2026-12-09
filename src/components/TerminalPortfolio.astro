@@ -107,14 +107,20 @@ const experienceIds = [
       const login = hero?.querySelector("[data-terminal-login]");
       const content = hero?.querySelector(".tp-hero-content");
       if (!hero || !login || !content || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      login.hidden = false;
       content.inert = true;
-      hero.classList.add("is-logging-in");
-      window.setTimeout(() => {
-        hero.classList.remove("is-logging-in");
-        login.hidden = true;
-        content.inert = false;
-      }, 8000);
+      hero.classList.add("is-loading-font");
+      const fontReady = document.fonts?.load('400 16px "GRUB Unicode"') ?? Promise.resolve();
+      Promise.race([fontReady, new Promise((resolve) => window.setTimeout(resolve, 3000))])
+        .catch(() => {})
+        .then(() => {
+          login.hidden = false;
+          hero.classList.replace("is-loading-font", "is-logging-in");
+          window.setTimeout(() => {
+            hero.classList.remove("is-logging-in");
+            login.hidden = true;
+            content.inert = false;
+          }, 8000);
+        });
     })();
   </script>
 
@@ -426,6 +432,7 @@ const experienceIds = [
   }
   .tp-login[hidden] { display: none; }
   .tp-login p { margin-bottom: 4px; }
+  .tp-hero.is-loading-font .tp-hero-content,
   .tp-hero.is-logging-in .tp-hero-content { opacity: 0; }
   .tp-hero.is-logging-in .tp-login p {
     opacity: 0;
