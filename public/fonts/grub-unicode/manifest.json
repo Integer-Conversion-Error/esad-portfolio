@@ -1,0 +1,33 @@
+{
+  "originalInput": "/usr/share/grub/unicode.pf2",
+  "originalInputSHA256": "dc6d6a18148cef2a1e2fcba91feed2642f47f85ca9eb0509485265544982d804",
+  "sourcePackage": "grub2-common 2.14-2ubuntu2",
+  "subsetSource": "public/fonts/grub-unicode/grub-unicode-source.pf2",
+  "subsetSourceSHA256": "269e13408f8131c2f5e5461e84f4344cf703e07d11282713501934c172aac198",
+  "originalFontName": "GNU Unifont Regular 16",
+  "originalFontFamily": "GNU Unifont",
+  "browserFontFamily": "GRUB Unicode",
+  "conversion": "Exact unhinted square outlines of each lit PF2 bitmap pixel; no substituted font",
+  "nativePixelSize": 16,
+  "ascentPixels": 14,
+  "descentPixels": 2,
+  "fontWeight": 400,
+  "unicodeGlyphCount": 3505,
+  "requestedRanges": "0020-024F,0300-052F,1E00-1EFF,2000-206F,2070-209F,20A0-20CF,2100-214F,2190-23FF,2400-243F,2500-27BF,27C0-27EF,27F0-27FF,2900-297F,2B00-2BFF,FFFD",
+  "includedRanges": [
+    "U+0020-U+024F",
+    "U+0300-U+052F",
+    "U+1E00-U+1EFF",
+    "U+2000-U+20CF",
+    "U+2100-U+214F",
+    "U+2190-U+243F",
+    "U+2500-U+27FF",
+    "U+2900-U+297F",
+    "U+2B00-U+2BFF",
+    "U+FFFD"
+  ],
+  "webfont": "public/fonts/grub-unicode/grub-unicode.woff2",
+  "webfontSHA256": "780d72a7622c0764b42eecddda2c7e563c0057a73f3b3bcf1d14cde02f555c45",
+  "webfontBytes": 55244,
+  "verifiedWithFreeType": true
+}

@@ -1,0 +1,9 @@
+/* Browser-compatible outlines preserving GRUB unicode.pf2's pixel glyphs.
+   GNU Unifont regular 16; see /fonts/grub-unicode/LICENSE.txt. */
+@font-face {
+  font-family: "GRUB Unicode";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/grub-unicode/grub-unicode.woff2") format("woff2");
+}

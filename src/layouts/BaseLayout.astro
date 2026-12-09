@@ -21,6 +21,8 @@ const {
 // The production site is a deliberate dark experience. Auto remains available
 // for experiments that need to honor the user's operating-system preference.
 const dataTheme = theme === "auto" ? null : theme;
+// The archived design-comparison page is the only surface using the serif face.
+const needsSerifFont = Astro.url.pathname.replace(/\/$/, "") === "/directions";
 ---
 
 <!doctype html>
@@ -36,12 +38,14 @@ const dataTheme = theme === "auto" ? null : theme;
     <meta property="og:type" content="website" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap"
-    />
+    <link rel="preload" href="/fonts/grub-unicode/grub-unicode.woff2" as="font" type="font/woff2" crossorigin />
+    {needsSerifFont && (
+      <>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" />
+      </>
+    )}
 
     <title>{title}</title>
     <slot name="head" />
