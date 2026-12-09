@@ -44,8 +44,8 @@ or document preview. Avoid gradients, glow, glass, and unrelated accent colors.
 
 - Maximum content width: `1440px`.
 - Side padding: `72px` desktop, `48px` tablet, `24px` mobile.
-- Use section prompts and quiet rules to organize the page. Keep generous space
-  between sections and a visible hint of the next section below the hero.
+- Use section prompts and quiet rules to organize the page. Keep section spacing
+  compact and a visible hint of the next section below the hero.
 - Project records can pair concise copy with a real visual on desktop. Stack
   title, outcome, evidence, visual, and actions into one reading column on mobile.
 - Avoid floating cards, badge clouds, and repeated labels that add length without

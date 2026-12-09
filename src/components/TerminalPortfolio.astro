@@ -337,7 +337,7 @@ const experienceIds = [
   .tp-menu, .tp-drawer { display: none; }
 
   .tp-hero {
-    min-height: max(680px, calc(100svh - 154px));
+    min-height: max(580px, calc(75svh - 64px));
     border-bottom: 1px solid var(--tp-orange);
   }
   .tp-hero-shell {
@@ -352,7 +352,7 @@ const experienceIds = [
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-block: 64px 78px;
+    padding-block: 48px 52px;
   }
   .tp-hero-content { transition: opacity 180ms ease-out; }
   .tp-hero-prompt {
@@ -369,7 +369,7 @@ const experienceIds = [
   .tp-hero-signal {
     width: 76px;
     height: 2px;
-    margin: 20px 0 28px;
+    margin: 16px 0 20px;
     background: var(--tp-orange);
   }
   .tp-hero h1 {
@@ -409,7 +409,7 @@ const experienceIds = [
     min-height: 44px;
     display: inline-flex;
     align-items: center;
-    margin-top: 36px;
+    margin-top: 24px;
     font-size: 23px;
     font-weight: 500;
     line-height: 1.4;
@@ -454,13 +454,13 @@ const experienceIds = [
   @keyframes tp-terminal-line { to { opacity: 1; } }
 
   .tp-section { border-bottom: 1px solid var(--tp-rule); }
-  .tp-section > .tp-shell { padding-block: 104px; }
+  .tp-section > .tp-shell { padding-block: 64px; }
   .tp-work { position: relative; }
   .tp-legacy-anchor { position: absolute; top: 0; scroll-margin-top: 64px; }
   .tp-projects { margin: 0; padding: 0; list-style: none; }
   .tp-projects > li { margin: 0; padding: 0; }
   .tp-section-title {
-    margin-bottom: 42px;
+    margin-bottom: 30px;
     color: var(--tp-paper);
     font-size: 56px;
     font-weight: 500;
@@ -476,7 +476,7 @@ const experienceIds = [
     grid-template-columns: minmax(0, 1.25fr) minmax(260px, .8fr);
     align-items: center;
     gap: 64px;
-    padding: 58px 0;
+    padding: 40px 0;
     border-top: 1px solid var(--tp-rule);
   }
   .tp-project-copy { min-width: 0; }
@@ -497,7 +497,7 @@ const experienceIds = [
   }
   .tp-project-outcome {
     max-width: 32ch;
-    margin-top: 22px;
+    margin-top: 16px;
     color: var(--tp-paper);
     font-size: 23px;
     line-height: 1.42;
@@ -515,7 +515,7 @@ const experienceIds = [
     flex-wrap: wrap;
     align-items: center;
     gap: 12px 28px;
-    margin-top: 28px;
+    margin-top: 20px;
     color: var(--tp-muted);
     font-size: 13px;
     line-height: 1.5;
@@ -552,7 +552,7 @@ const experienceIds = [
     display: grid;
     grid-template-columns: minmax(360px, .9fr) minmax(0, 1fr);
     gap: 32px;
-    padding: 30px 0;
+    padding: 22px 0;
     border-top: 1px solid var(--tp-rule);
   }
   .tp-history-identity {
@@ -622,7 +622,7 @@ const experienceIds = [
     grid-template-columns: minmax(190px, .65fr) minmax(0, 1fr) auto;
     align-items: baseline;
     gap: 24px;
-    padding: 24px 0;
+    padding: 18px 0;
     border-top: 1px solid var(--tp-rule);
   }
   .tp-project-compact h3 {
@@ -689,7 +689,7 @@ const experienceIds = [
   }
   .tp-email:hover { color: var(--tp-orange); }
   .tp-email span { color: var(--tp-orange); }
-  .tp-social-links { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 48px; }
+  .tp-social-links { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 28px; }
   .tp-social-links a {
     min-height: 44px;
     display: inline-flex;
@@ -786,7 +786,7 @@ const experienceIds = [
     .tp-drawer a:hover { color: var(--tp-orange); }
 
     .tp-hero-shell { padding-block: 20px 28px; }
-    .tp-hero-stage { padding-block: 52px 60px; }
+    .tp-hero-stage { padding-block: 40px 44px; }
     .tp-hero h1 { font-size: 50px; }
     .tp-hero-prompt { font-size: 26px; }
     .tp-hero-records { gap: 16px; }
@@ -794,13 +794,13 @@ const experienceIds = [
     .tp-hero-link { font-size: 20px; }
     .tp-login { padding-top: 56px; font-size: 18px; }
 
-    .tp-section > .tp-shell { padding-block: 72px; }
-    .tp-work > .tp-shell { padding-top: 48px; }
+    .tp-section > .tp-shell { padding-block: 52px; }
+    .tp-work > .tp-shell { padding-top: 52px; }
     .tp-section-title { font-size: 46px; margin-bottom: 32px; }
     .tp-project {
       grid-template-columns: 1fr;
       gap: 28px;
-      padding: 46px 0;
+      padding: 34px 0;
     }
     .tp-project-visual {
       max-width: 520px;
@@ -829,16 +829,16 @@ const experienceIds = [
   }
 
   @media (max-width: 480px) {
-    .tp-hero { min-height: max(620px, calc(100svh - 154px)); }
-    .tp-hero-stage { padding-block: 42px 54px; }
+    .tp-hero { min-height: 620px; }
+    .tp-hero-stage { padding-block: 32px 40px; }
     .tp-hero-prompt { font-size: 20px; overflow-wrap: anywhere; }
     .tp-hero h1 { font-size: 34px; line-height: 1.18; }
     .tp-hero-link { margin-top: 20px; font-size: 18px; }
     .tp-login { padding-top: 46px; font-size: 16px; }
-    .tp-section > .tp-shell { padding-block: 64px; }
-    .tp-work > .tp-shell { padding-top: 42px; }
+    .tp-section > .tp-shell { padding-block: 44px; }
+    .tp-work > .tp-shell { padding-top: 44px; }
     .tp-section-title { font-size: 34px; }
-    .tp-project { padding: 38px 0; }
+    .tp-project { padding: 28px 0; }
     .tp-project-heading { gap: 12px; }
     .tp-project-index { font-size: 13px; }
     .tp-project h3 { font-size: 29px; }
