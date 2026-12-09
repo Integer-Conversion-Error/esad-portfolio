@@ -109,7 +109,7 @@ export const caseStudies: CaseStudy[] = [
     contribution: "I built React listing and administration screens, Express routes, and the PostgreSQL catalogue model. The work includes shortlists, listing reports, dealership membership, and tools for maintaining vehicle attributes and configurations.",
     architecture: "A React and TypeScript client calls the Express API. PostgreSQL separates reusable vehicle catalogue records from listings and seller relationships. Administrative screens manage that shared catalogue rather than duplicating specifications inside every listing.",
     flow: ["React buyer + seller views", "Express API", "PostgreSQL catalogue + listings"],
-    flowNote: "This marketplace is distinct from the older AutoScraper project.",
+    flowNote: "This marketplace is distinct from AutoScraper.",
     challenge: "Vehicle specifications vary by trim and powertrain. Normalized catalogue records keep those relationships explicit, but require more editing tooling. I added dedicated administration screens for configurations, transmissions, and attributes.",
     outcome: "The repository contains listing workflows, catalogue administration, and the relational schema. It establishes implementation progress, rather than a launched marketplace or verified sales activity.",
     next: "Sponsored listings are documented, but a plan isn't proof of completed payments. Public launch, usage, and transaction results aren't verified.",
