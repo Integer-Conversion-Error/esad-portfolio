@@ -48,7 +48,7 @@
   --font-display: var(--font-mono);
   --font-sans: var(--font-mono);
   --font-mono: "GRUB Unicode", "DejaVu Sans Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-mono);
 
   /* --- Type scale --- */
   --text-display: 80px;

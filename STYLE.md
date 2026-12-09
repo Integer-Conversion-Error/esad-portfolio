@@ -29,7 +29,7 @@ or document preview. Avoid gradients, glow, glass, and unrelated accent colors.
 ## Typography
 
 - Use self-hosted GRUB Unicode for headings, body, navigation, prompts, code, and
-  links across the portfolio, case studies, and writing pages. Its webfont is
+  links across all pages. Its webfont is
   converted from `unicode.pf2` (GNU Unifont Regular 16), preserving the bitmap
   glyphs and metrics. The source is regular-only; browsers synthesize bold and
   italic emphasis. Keep system monospace fallbacks for unsupported characters.
