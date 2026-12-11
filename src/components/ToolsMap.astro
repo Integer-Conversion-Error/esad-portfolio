@@ -15,6 +15,7 @@ const groups = [
 const aliases: Record<string, string> = {
   "c++": "c/c++",
   "esp32-s3": "esp32",
+  "esp32-p4": "esp32",
   "esp32-wrover": "esp32",
   "orange pi 5": "orange pi",
   "onnx": "onnx runtime",
@@ -37,7 +38,6 @@ for (const project of [...leadProjects, ...caseStudies, ...smallProjects]) {
 const projectList = [...projects.values()];
 const extraProjectTools: Record<string, string[]> = {
   // These are named in the existing project narratives, outside the short stacks.
-  "mmwave radar": ["parkopticon"],
   "ci/cd": ["raindropticon"],
 };
 const workTools = [
