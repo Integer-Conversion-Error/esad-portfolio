@@ -17,6 +17,8 @@ type PortfolioProject = {
   title: string;
   description: string;
   evidence?: string;
+  narrative?: string;
+  narrativeLabel?: string;
   year?: string;
   visualHint?: Project["visualHint"];
   url?: string;
@@ -90,7 +92,7 @@ const experienceIds = [
           <p class="tp-hero-records-label" id="hero-projects-label">Selected projects</p>
           <ol class="tp-hero-records" aria-labelledby="hero-projects-label">
             <li><a href="#raindropticon" aria-label="Raindropticon: Helping Ottawa businesses stop chasing crews and get results"><span>01</span> Helping Ottawa businesses stop chasing crews and get results.</a></li>
-            <li><a href="#parkopticon" aria-label="Parkopticon: Who likes parking tickets? Not me."><span>02</span> Who likes parking tickets? Not me.</a></li>
+            <li><a href="#parkopticon" aria-label="ParkOpticon: Who likes parking tickets? Not me."><span>02</span> Who likes parking tickets? Not me.</a></li>
             <li><a href="#home-intercom" aria-label="Home Intercom: Getting everyone downstairs for dinner"><span>03</span> Getting everyone downstairs for dinner.</a></li>
           </ol>
           <a class="tp-hero-link" href="#projects" aria-label="Jump to all projects">
@@ -166,6 +168,12 @@ const experienceIds = [
                     </div>
                     <p class="tp-project-outcome">{project.description}</p>
                     <p class="tp-project-evidence">{project.evidence}</p>
+                    {project.narrativeLabel && project.narrative && (
+                      <details class="tp-project-details">
+                        <summary>{project.narrativeLabel}</summary>
+                        {project.narrative.split("\n\n").map((paragraph) => <p>{paragraph}</p>)}
+                      </details>
+                    )}
                     <div class="tp-project-footer">
                       <p>{project.year}</p>
                       <div class="tp-project-links">
@@ -503,13 +511,21 @@ const experienceIds = [
     line-height: 1.42;
     letter-spacing: -0.035em;
   }
-  .tp-project-evidence {
+  .tp-project-evidence, .tp-project-details {
     max-width: 58ch;
     margin-top: 14px;
     color: var(--tp-muted);
     font-size: 15px;
     line-height: 1.6;
   }
+  .tp-project-details { max-width: 72ch; }
+  .tp-project-details summary {
+    width: fit-content;
+    padding-block: 8px;
+    color: var(--tp-orange);
+    cursor: pointer;
+  }
+  .tp-project-details p + p { margin-top: 14px; }
   .tp-project-footer {
     display: flex;
     flex-wrap: wrap;
@@ -843,7 +859,7 @@ const experienceIds = [
     .tp-project-index { font-size: 13px; }
     .tp-project h3 { font-size: 29px; }
     .tp-project-outcome { font-size: 19px; margin-top: 16px; }
-    .tp-project-evidence { font-size: 14px; }
+    .tp-project-evidence, .tp-project-details { font-size: 14px; }
     .tp-project-visual { min-height: 180px; padding: 12px; }
     .tp-project-visual :global(.illus) { max-height: 210px; }
     .tp-history-identity h3 { font-size: 20px; }
