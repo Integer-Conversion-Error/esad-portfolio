@@ -29,6 +29,14 @@ try {
       const response = await page.goto(new URL(path, base).href, { waitUntil: "networkidle" });
       assert.equal(response.status(), 200, path);
       assert.equal(await page.locator("h1").count(), 1, `${path}: one h1`);
+      if (path === "/") {
+        const park = page.locator("#parkopticon");
+        assert.match(await park.innerText(), /20\.48 FPS.*9\.2%/);
+        const details = park.locator("details");
+        assert.equal(await details.getAttribute("open"), null);
+        await details.locator("summary").press("Enter");
+        assert.match(await details.innerText(), /ESP32-S3.*146\.1%/);
+      }
       const overflowing = await page.evaluate(() => [...document.body.querySelectorAll("*")].filter((el) => {
         const bounds = el.getBoundingClientRect();
         const style = getComputedStyle(el);

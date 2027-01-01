@@ -35,6 +35,7 @@ export type Project = {
   title: string;
   subtitle: string;
   narrative: string;
+  narrativeLabel?: string;
   outcome: string;
   evidence: string;
   year: string;
@@ -213,15 +214,20 @@ export const leadProjects: Project[] = [
   },
   {
     slug: "parkopticon",
-    title: "Parkopticon",
+    title: "ParkOpticon",
     subtitle: "A real-time street-parking map with enforcement alerts.",
-    narrative:
-      "ParkOpticon combines a React Native and Expo parking map with a team-built edge vision prototype. I generated synthetic images and corrected bounding-box labels for police, campus security, and Ottawa bylaw vehicle detection. I trained a YOLOv11 teacher, then used its predictions as labels to train a smaller ESP-DET model that ran on the team’s ESP32-P4 prototype.",
+    narrativeLabel: "Training and live camera tests",
+    narrative: [
+      "ParkOpticon pairs a React Native and Expo parking map with our team’s camera prototype. I generated synthetic images and corrected bounding boxes for police, campus security, and Ottawa bylaw vehicles. I trained a YOLOv11 teacher and used its predictions as labels for a smaller ESP-DET student.",
+      "The ESP32-P4 averaged 9.74 FPS when capped at 10 FPS normally and 9 FPS during transfers. We raised both limits to 21 FPS and staggered frames across two detectors. At those fixed limits, throughput rose from 18.75 to 20.48 FPS (+9.2%). Including the higher limits, the gain was 110.3%.",
+      "During active transfers, the P4 averaged 19.85 FPS. The test measured local delivery to the onboard C6 and excluded LTE uploads.",
+      "The LilyGO ESP32-S3 ran one detector on both cores. In a separate camera test with no detections, throughput rose from 4.34 to 10.68 FPS (+146.1%, or 2.46×). Both boards reused SRAM and kept the same model weights and input resolution.",
+    ].join("\n\n"),
     outcome: "Give drivers a shared map of open spots and nearby enforcement activity.",
-    evidence: "A YOLOv11 teacher supplied labels for an ESP-DET student that ran on ESP32-P4.",
+    evidence: "The ESP32-P4 averaged 20.48 FPS with event sending enabled, up 9.2% at fixed limits. The onboard C6 verified all 130 events locally.",
     year: "Nov 2025 — Present",
     role: "Mobile + edge-AI",
-    stack: ["React Native", "Expo", "YOLOv11", "ESP-DET", "ESP32-P4"],
+    stack: ["React Native", "Expo", "YOLOv11", "ESP-DET", "ESP32-P4", "ESP32-S3"],
     visualHint: "parkopticon",
     github: "https://github.com/Integer-Conversion-Error/park-opticon",
   },
